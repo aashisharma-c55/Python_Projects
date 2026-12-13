@@ -5,6 +5,8 @@ Welcome to my Python Projects repository! This repository contains a collection 
  📂 Projects
 
 - **Games:** A collection of fun and interactive Python games.
+
+  
 🎮 Let's Play Game!
 This is a fun Python project that allows users to play two simple games:
 ✊ Stone – Paper – Scissors 🎲 Dice Roll Game
@@ -14,6 +16,8 @@ The program is menu-driven and uses random number generation to simulate game re
 
 
 - **ATM Model:** A simple ATM simulation demonstrating basic banking operations.
+
+  
   💳 ATM-Simulation:
      This is a simple ATM Simulation project in Python.
      It mimics the basic functions of a real ATM machine like checking balance, depositing money, withdrawing money, and viewing transaction history.
