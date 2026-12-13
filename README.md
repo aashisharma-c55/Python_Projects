@@ -1,36 +1,51 @@
- 🐍 Python Projects
+# 🐍 Python Projects
 
-Welcome to my Python Projects repository! This repository contains a collection of Python applications and mini-projects created while learning and exploring Python programming.
+Welcome to my **Python Projects** repository! This repository contains a collection of Python applications and mini-projects developed while learning and exploring Python programming.
 
- 📂 Projects
+## 📂 Projects
 
-- **Games:** A collection of fun and interactive Python games.
+### 🎮 1. Games – Stone Paper Scissors & Dice Roll
 
-  
-🎮 Let's Play Game!
-     This is a fun Python project that allows users to play two simple games:
-     ✊ Stone – Paper – Scissors 🎲 Dice Roll Game
-     The program is menu-driven and uses random number generation to simulate game results.
-     🚀 Features: Play Stone–Paper–Scissors against the computer, Roll dice and get random outcomes, Menu-based game selection, Simple and beginner-friendly code,
-     🛠️ Technologies Used: Python, Random module.
+A fun, menu-driven Python project that allows users to play two simple games.
 
+**Games Included:**
+- ✊ Stone – Paper – Scissors
+- 🎲 Dice Roll Game
 
-- **ATM Model:** A simple ATM simulation demonstrating basic banking operations.
+**✨ Features:**
+- Play Stone–Paper–Scissors against the computer.
+- Roll a dice and get random outcomes.
+- Menu-based game selection.
+- Simple and beginner-friendly implementation.
 
-  
-  💳 ATM-Simulation:
-  This is a simple ATM Simulation project in Python.
-  It mimics the basic functions of a real ATM machine like checking balance, depositing money, withdrawing money, and viewing transaction history.
-  This project is created for learning purposes and does not involve real banking operations.
-🚀 Features:
-  Display account balance,
-  Deposit money,
-  Withdraw money,
-  View transaction statement,
-  Menu-driven program.
-🛠️ Technologies Used:
-  Python (Core Programming),
-  File Handling (for storing transactions).
+**🛠️ Technologies Used:**
+- Python
+- Random Module
 
+---
 
-More projects coming soon! 🚀
+### 💳 2. ATM Simulation
+
+A simple ATM Simulation project built using Python. It mimics basic ATM operations and helps demonstrate fundamental programming concepts and file handling.
+
+**✨ Features:**
+- Check account balance.
+- Deposit money.
+- Withdraw money.
+- View transaction history.
+- Menu-driven interface.
+- Store transactions using file handling.
+
+**🛠️ Technologies Used:**
+- Python (Core Programming)
+- File Handling
+
+---
+
+## 🎯 Purpose
+
+The goal of this repository is to practice Python programming, strengthen problem-solving skills, and build practical applications.
+
+## 🚀 More Projects Coming Soon!
+
+*Learning, building, and improving one project at a time.* 💻
