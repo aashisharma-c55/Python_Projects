@@ -8,11 +8,11 @@ Welcome to my Python Projects repository! This repository contains a collection 
 
   
 🎮 Let's Play Game!
-This is a fun Python project that allows users to play two simple games:
-✊ Stone – Paper – Scissors 🎲 Dice Roll Game
-The program is menu-driven and uses random number generation to simulate game results.
-🚀 Features: Play Stone–Paper–Scissors against the computer, Roll dice and get random outcomes, Menu-based game selection, Simple and beginner-friendly code,
-🛠️ Technologies Used: Python, Random module.
+     This is a fun Python project that allows users to play two simple games:
+     ✊ Stone – Paper – Scissors 🎲 Dice Roll Game
+     The program is menu-driven and uses random number generation to simulate game results.
+     🚀 Features: Play Stone–Paper–Scissors against the computer, Roll dice and get random outcomes, Menu-based game selection, Simple and beginner-friendly code,
+     🛠️ Technologies Used: Python, Random module.
 
 
 - **ATM Model:** A simple ATM simulation demonstrating basic banking operations.
